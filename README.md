@@ -1,6 +1,15 @@
 # Processamento Gráfico 2026-2 — Atividades Práticas C++ / OpenGL
 
-Este repositório contém a implementação das atividades e exercícios da disciplina de **Processamento Gráfico**, organizados em um projeto C++ modularizado com **OpenGL (GLFW / GLEW / GLM)** no Visual Studio.
+![C++](https://img.shields.io/badge/C++-17-00599C?style=flat&logo=cplusplus&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-3.3%20Core-5586A4?style=flat&logo=opengl&logoColor=white)
+![GLFW](https://img.shields.io/badge/GLFW-3.4-555?style=flat)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91?style=flat)
+
+Este repositório contém a implementação das atividades e exercícios da disciplina de **Processamento Gráfico** (Ciência da Computação, Unisinos), organizados em um projeto C++ modularizado com **OpenGL (GLFW / GLEW / GLM)** no Visual Studio.
+
+**Destaques:** camada própria de abstração sobre OpenGL (janela, shaders e malhas), geometrias paramétricas interativas, múltiplas viewports e animação de objetos criados com o mouse, tudo acessível a partir de um menu único no console.
+
+> Repositório derivado de [fellowsheep/PG2026-2](https://github.com/fellowsheep/PG2026-2), material base da disciplina.
 
 ---
 
@@ -28,7 +37,7 @@ PG2026-2/
 │   ├── main.cpp               # Menu principal de navegação via console
 │   ├── Project1.vcxproj       # Configuração do projeto do Visual Studio
 │   └── Project1.vcxproj.filters
-├── CMakeLists.txt             # Arquivo de build para suporte a CMake
+├── CMakeLists.txt             # Build CMake experimental (o build suportado é o do Visual Studio)
 └── README.md
 ```
 
